@@ -1,0 +1,7 @@
+streamlit
+pandas
+plotly
+matplotlib
+gspread==5.12.0
+google-auth==2.23.0
+
